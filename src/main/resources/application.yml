@@ -102,7 +102,7 @@ app:
     issuer: tomato-live
 
   payment:
-    webhook-secret: ${PAYMENT_WEBHOOK_SECRET:whsec_aiopen_r2_test}
+    webhook-secret: ${PAYMENT_WEBHOOK_SECRET:}
     tolerance-seconds: ${PAYMENT_WEBHOOK_TOLERANCE_SECONDS:300}
 
   dispatch:
