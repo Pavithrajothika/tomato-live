@@ -1,0 +1,31 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tomato_live}
+    username: ${DB_USERNAME:tomato}
+    password: ${DB_PASSWORD:tomato_local_dev}
+
+  rabbitmq:
+    username: ${RABBITMQ_USERNAME:tomato}
+    password: ${RABBITMQ_PASSWORD:tomato_local_dev}
+
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+
+management:
+  endpoint:
+    health:
+      show-details: always
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:local-dev-only-jwt-secret-key-please-override-in-prod-2026}
+  eval:
+    actors-enabled: ${EVAL_ACTORS_ENABLED:true}
+
+logging:
+  level:
+    com.tomato: DEBUG
+    org.flywaydb: INFO
+    org.hibernate.SQL: WARN
